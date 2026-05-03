@@ -1,0 +1,27 @@
+﻿@using Detail_PageTask.Models
+@model Product
+
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="~/images/@Model.Image" class="img-fluid" alt="@Model.Name">S
+        </div>
+
+        <div class="col-md-6">
+            <h1>@Model.Name</h1>
+            <h3 class="text-primary">Qiymət: @Model.Price AZN</h3>
+            
+            <hr />
+            
+            <h5>Məhsul haqqında:</h5>
+            <p>@Model.Description</p>
+
+            @if (Model.Category != null)
+            {
+                <p><strong>Kateqoriya:</strong> @Model.Category.Name</p>
+            }
+            
+            <a asp-controller="Home" asp-action="Index" class="btn btn-secondary mt-3">Geri qayıt</a>
+        </div>
+    </div>
+</div>

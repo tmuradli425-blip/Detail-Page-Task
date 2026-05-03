@@ -1,0 +1,196 @@
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\appsettings.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Detail PageTask.staticwebassets.runtime.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Detail PageTask.staticwebassets.endpoints.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Detail PageTask.exe
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Detail PageTask.deps.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Detail PageTask.runtimeconfig.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Detail PageTask.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Detail PageTask.pdb
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Humanizer.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Formats.Nrbf.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Resources.Extensions.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.csproj.AssemblyReference.cache
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.AssemblyInfoInputs.cache
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.AssemblyInfo.cs
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.csproj.CoreCompileInputs.cache
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.RazorAssemblyInfo.cache
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.RazorAssemblyInfo.cs
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\scopedcss\bundle\Detail PageTask.styles.css
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\1r8wvht9ks-{0}-tadiqm8zbc-tadiqm8zbc.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\ptsycccx1m-{0}-ke4mfrzjse-ke4mfrzjse.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\tacfa35sc2-{0}-s8xy9si0qv-s8xy9si0qv.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\vl7w3jalxc-{0}-exmbudilwr-exmbudilwr.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\snnws9rgp9-{0}-oilabnnvsh-oilabnnvsh.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\8qy39q9tkc-{0}-5ipweew5fc-5ipweew5fc.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\kac6u5yky0-{0}-wc0qk21a6z-wc0qk21a6z.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\y8r2yqclga-{0}-o1ikdnjsj3-o1ikdnjsj3.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\sjg88uf5lz-{0}-vg6ahl3tca-vg6ahl3tca.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\tloxbn3ymg-{0}-zw1ph28e74-zw1ph28e74.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\kufhfixu18-{0}-6an0kj7vyt-6an0kj7vyt.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\3jqd887ve3-{0}-jemla91gkx-jemla91gkx.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\296n827cif-{0}-qmj3myevof-qmj3myevof.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\rrtj98ngqt-{0}-nme379vc68-nme379vc68.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\h08ri84pd7-{0}-ew4g46qv2z-ew4g46qv2z.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\0eyecftvfv-{0}-zqyk173tgw-zqyk173tgw.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\7el80fqt5v-{0}-pvta29gpoi-pvta29gpoi.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\woubldqag7-{0}-feh0jahy3n-feh0jahy3n.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\ogy3056jsy-{0}-k9gvo5v6by-k9gvo5v6by.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\opgbhezqcu-{0}-37f4l9etfk-37f4l9etfk.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\yt20en7xby-{0}-9ugm0d1n88-9ugm0d1n88.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\o1qcubzk4g-{0}-mnt4vso95w-mnt4vso95w.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\6jbzwuggn0-{0}-17ystvexh9-17ystvexh9.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\kzhdnsnct8-{0}-18rd5tsw0i-18rd5tsw0i.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\lgk660exsz-{0}-20n15fl9bv-20n15fl9bv.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\2f2zfpzn4p-{0}-hjs8mp4uzd-hjs8mp4uzd.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\bad05serle-{0}-trdx6ppnws-trdx6ppnws.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\compressed\6hs1xpjiro-{0}-wccbcf5uub-wccbcf5uub.gz
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail P.BFF532AF.Up2Date
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\refint\Detail PageTask.dll
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.pdb
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\Detail PageTask.genruntimeconfig.cache
+C:\Users\raufu\source\repos\Detail PageTask\Detail PageTask\obj\Debug\net10.0\ref\Detail PageTask.dll
